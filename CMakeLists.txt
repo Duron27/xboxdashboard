@@ -62,14 +62,16 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     ${XBOXRECOMP_DIR}/src/kernel
 )
 
-target_link_libraries(${PROJECT_NAME} PRIVATE
-    d3d11
-    dxgi
-    dxguid
-    xinput
-    winmm
-    dbghelp
-)
+if(WIN32)
+    target_link_libraries(${PROJECT_NAME} PRIVATE
+        d3d11
+        dxgi
+        dxguid
+        xinput
+        winmm
+        dbghelp
+    )
+endif()
 
 if(MSVC)
     # /Zi even in Release. Every generated function is a real symbol
@@ -91,6 +93,12 @@ if(MSVC)
         /OPT:REF
         /OPT:ICF
     )
+endif()
+
+if(NOT MSVC)
+    # Same reasons as the MSVC block: generated code is warning soup, and -g
+    # keeps sub_XXXXXXXX symbols for gdb and the fault handler.
+    target_compile_options(${PROJECT_NAME} PRIVATE -w -g)
 endif()
 
 set_target_properties(${PROJECT_NAME} PROPERTIES

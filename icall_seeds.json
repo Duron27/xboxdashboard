@@ -48,6 +48,18 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0002B687",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0002BD81",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0002BEA1",
   "flags": 3,
   "seen": "both",
@@ -66,9 +78,39 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0002D771",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0002D7CB",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0002D7E2",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0002E6E8",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0002E6EE",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0002E6F2",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -90,6 +132,36 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0003081F",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00030A83",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00030AFF",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00030C26",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00030D5B",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00030F26",
   "flags": 2,
   "seen": "unresolved",
@@ -108,9 +180,33 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x000314C4",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000314E0",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00031611",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00031754",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00031770",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -132,9 +228,33 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0003196C",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000319BF",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0003265C",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003269B",
+  "flags": 2,
+  "seen": "unresolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000326A1",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -156,9 +276,69 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x00032B14",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00033167",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000332EC",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000332F4",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000332FC",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00033304",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003333C",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00033CF8",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00033D10",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000343CE",
+  "flags": 2,
+  "seen": "unresolved",
+  "source": "manual: follows noreturn HalReturnToFirmware+int3 in sub_000341C2"
+ },
+ {
+  "start": "0x0003443D",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -168,9 +348,27 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x00034869",
+  "flags": 2,
+  "seen": "unresolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00034924",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00035259",
   "flags": 1,
   "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000352AD",
+  "flags": 2,
+  "seen": "unresolved",
   "source": "icall-feedback"
  },
  {
@@ -222,6 +420,12 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0003D4F5",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0003D51D",
   "flags": 1,
   "seen": "resolved",
@@ -264,9 +468,39 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0003DC32",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003DC38",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0003DC3E",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003DEEA",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003DF89",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003E0FA",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -297,6 +531,12 @@
   "start": "0x0003E951",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003E9E1",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -444,9 +684,27 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0003FA5E",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003FAF2",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0003FB7E",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0003FBB0",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -462,6 +720,18 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x000419A6",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000419EB",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00041ABF",
   "flags": 2,
   "seen": "unresolved",
@@ -474,7 +744,19 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x00042AA0",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00042F02",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00042F1C",
   "flags": 1,
   "seen": "resolved",
   "source": "icall-feedback"
@@ -486,9 +768,69 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x00042F7B",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00042F81",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00043889",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00043936",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000448AF",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0004496E",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00044A60",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00044B69",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00044D22",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00044DED",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00044E61",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -528,6 +870,12 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x000455EA",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00045A55",
   "flags": 2,
   "seen": "unresolved",
@@ -546,15 +894,39 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x00046047",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0004604B",
   "flags": 3,
   "seen": "both",
   "source": "icall-feedback"
  },
  {
+  "start": "0x000460D0",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00046243",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x000462B9",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000465AD",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -570,9 +942,27 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x000469CB",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00046A4B",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00046B53",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x00046C53",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -612,6 +1002,12 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0004A05B",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0004A07A",
   "flags": 3,
   "seen": "both",
@@ -627,6 +1023,12 @@
   "start": "0x0004A187",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0004A1C3",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
@@ -654,6 +1056,12 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0004A675",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x0004A769",
   "flags": 3,
   "seen": "both",
@@ -661,6 +1069,12 @@
  },
  {
   "start": "0x0004A897",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0004B0A9",
   "flags": 1,
   "seen": "resolved",
   "source": "icall-feedback"
@@ -708,6 +1122,12 @@
   "source": "icall-feedback"
  },
  {
+  "start": "0x0005815E",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
   "start": "0x00058C84",
   "flags": 1,
   "seen": "resolved",
@@ -733,6 +1153,12 @@
  },
  {
   "start": "0x0005C915",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x0005CA1C",
   "flags": 1,
   "seen": "resolved",
   "source": "icall-feedback"
@@ -1497,6 +1923,78 @@
   "start": "0x000C0406",
   "flags": 3,
   "seen": "both",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C0459",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C09E2",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C09EC",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C23A4",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C23C1",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C2485",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C248F",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C2499",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C24BE",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C24E3",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C4EFC",
+  "flags": 1,
+  "seen": "resolved",
+  "source": "icall-feedback"
+ },
+ {
+  "start": "0x000C6298",
+  "flags": 1,
+  "seen": "resolved",
   "source": "icall-feedback"
  },
  {
